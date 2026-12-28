@@ -1,3 +1,7 @@
+# PAUSED (Blake, 2026-12-28): GitHub only reads .github/dependabot.yml, so this name turns
+# Dependabot version updates off while the project is paused. To resume, rename it back to
+# .github/dependabot.yml (see the project note notes/paused-workflows.md).
+#
 # Dependency updates (SEC-02): grouped and weekly, so a week's updates arrive as a few pull requests
 # (each runs CI, which costs Actions minutes). The dev-patch group merges itself once CI passes
 # (dependabot-automerge.yml, Blake 2026-10-07); every other update waits for review.
